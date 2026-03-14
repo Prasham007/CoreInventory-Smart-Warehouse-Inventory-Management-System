@@ -1,0 +1,35 @@
+{
+  "name": "CoreInventory",
+  "short_name": "CoreInv",
+  "description": "Modular Inventory Management System",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#070d1a",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/dashboard",
+      "description": "View inventory dashboard"
+    },
+    {
+      "name": "New Receipt",
+      "url": "/receipts",
+      "description": "Log incoming stock"
+    }
+  ]
+}
