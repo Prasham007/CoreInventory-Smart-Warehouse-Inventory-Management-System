@@ -71,6 +71,33 @@ Alerts    →  Twilio (WhatsApp) + SMTP (Email)
 
 ---
 
+## 🚀 Quick Start
+
+Docker is **not required** to run this project. The manual setup guide below works on all systems.  
+However, if you **already have Docker installed**, you can start the entire stack with a single command using the steps below.
+
+### Option A — Docker (Optional, fastest setup)
+
+```bash
+# Clone the repository
+git clone <your-repo>
+cd CoreInventory
+
+# Copy env and configure
+cp backend/.env.example backend/.env
+# Edit backend/.env with your email/twilio credentials
+
+# Start all services
+docker compose up -d
+
+# Seed demo data
+docker exec ci_backend python seed.py
+```
+
+Open: http://localhost:3000
+
+---
+
 ## 🚀 Setup Guide — Pick Your OS
 
 ---
